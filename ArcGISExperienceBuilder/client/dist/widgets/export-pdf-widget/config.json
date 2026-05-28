@@ -1,0 +1,17 @@
+{
+  "gpServiceUrl": "https://si-mr-recette.amee.ma/server/rest/services/GenererRapportExB/GPServer/G%C3%A9n%C3%A9rer%20Rapport%20ExB%20%20Word",
+  "quality": "standard",
+  "defaultTitle": "Rapport des Indicateurs",
+  "organisme": "AMEE",
+  "includeStats": true,
+  "includeCharts": true,
+  "generatePdf": false,
+  "captureScale": 2,
+  "maxImageWidth": 2400,
+  "captureDelayMs": 500,
+  "pollingIntervalMs": 2000,
+  "jobTimeoutMs": 300000,
+  "reportElements": [],
+  "selectedWidgets": [],
+  "widgetSelectionMode": "selected"
+}

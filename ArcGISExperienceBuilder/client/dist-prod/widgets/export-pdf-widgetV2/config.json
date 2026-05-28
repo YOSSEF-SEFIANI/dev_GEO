@@ -1,0 +1,16 @@
+{
+  "gpServiceUrl": "https://geoportail.anss.gov.ma/server/rest/services/GenerateCarteHybrid/GPServer/Generer%20Rapport%20PDF%20Hybride",
+  "quality": "standard",
+  "defaultTitle": "Rapport des Indicateurs",
+  "organisme": "ANSS",
+  "author": "ANSS / Direction des Systèmes d'Information",
+  "includeStats": true,
+  "includeCharts": true,
+  "captureScale": 2,
+  "maxImageWidth": 2400,
+  "captureDelayMs": 500,
+  "pollingIntervalMs": 2000,
+  "jobTimeoutMs": 300000,
+  "selectedWidgets": [],
+  "widgetSelectionMode": "all"
+}

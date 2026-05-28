@@ -1,0 +1,26 @@
+<svg width="68" height="56" viewBox="0 0 68 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Axes -->
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M7.5 8H8.5V47.5H60V48.5H7.5V8Z" fill="#444444"/>
+  <!-- Bars (green) -->
+  <rect x="12" y="38" width="5" height="10" fill="#4CAF50"/>
+  <rect x="22" y="32" width="5" height="16" fill="#4CAF50"/>
+  <rect x="32" y="28" width="5" height="20" fill="#4CAF50"/>
+  <rect x="42" y="22" width="5" height="26" fill="#4CAF50"/>
+  <rect x="52" y="18" width="5" height="30" fill="#4CAF50"/>
+  <!-- Line 1 (orange, primary axis) -->
+  <path d="M14.5 36 L24.5 30 L34.5 26 L44.5 20 L54.5 16" stroke="#FF5722" stroke-width="1.5" fill="none"/>
+  <circle cx="14.5" cy="36" r="2" fill="#FF5722"/>
+  <circle cx="24.5" cy="30" r="2" fill="#FF5722"/>
+  <circle cx="34.5" cy="26" r="2" fill="#FF5722"/>
+  <circle cx="44.5" cy="20" r="2" fill="#FF5722"/>
+  <circle cx="54.5" cy="16" r="2" fill="#FF5722"/>
+  <!-- Line 2 (blue, secondary axis on right) -->
+  <path d="M14.5 42 L24.5 38 L34.5 34 L44.5 30 L54.5 24" stroke="#2196F3" stroke-width="1.5" stroke-dasharray="3,2" fill="none"/>
+  <circle cx="14.5" cy="42" r="2" fill="#2196F3"/>
+  <circle cx="24.5" cy="38" r="2" fill="#2196F3"/>
+  <circle cx="34.5" cy="34" r="2" fill="#2196F3"/>
+  <circle cx="44.5" cy="30" r="2" fill="#2196F3"/>
+  <circle cx="54.5" cy="24" r="2" fill="#2196F3"/>
+  <!-- Secondary axis on right -->
+  <path d="M60 8 L60 48" stroke="#444444" stroke-width="0.5"/>
+</svg>

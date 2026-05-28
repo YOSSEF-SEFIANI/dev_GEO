@@ -1,0 +1,1249 @@
+{
+  "pages": {
+    "page_0": {
+      "id": "page_0",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "layout": {
+        "LARGE": "layout_0",
+        "SMALL": "layout_1"
+      },
+      "isDefault": true,
+      "isVisible": true,
+      "label": "Page"
+    }
+  },
+  "layouts": {
+    "layout_0": {
+      "type": "FIXED",
+      "content": {
+        "3": {
+          "type": "WIDGET",
+          "widgetId": "widget_25",
+          "bbox": {
+            "left": "8.5%",
+            "right": "64.2%",
+            "top": "5.6%",
+            "bottom": "87.7%",
+            "width": null,
+            "height": "6.7%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "AUTO",
+              "height": "AUTO"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "7": {
+          "type": "WIDGET",
+          "widgetId": "widget_30",
+          "bbox": {
+            "left": "0.3%",
+            "right": "67.5%",
+            "top": "12.4%",
+            "bottom": "6.2%",
+            "width": "32.2%",
+            "height": "81.4%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "8": {
+          "type": "WIDGET",
+          "widgetId": "widget_31",
+          "bbox": {
+            "left": "66.6%",
+            "right": "2.1%",
+            "top": "3.1%",
+            "bottom": "46.9%",
+            "width": "31.3%",
+            "height": "50.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": true
+            }
+          }
+        },
+        "9": {
+          "type": "WIDGET",
+          "widgetId": "widget_32",
+          "bbox": {
+            "left": "36.1%",
+            "right": "37.1%",
+            "top": "3.1%",
+            "bottom": "46.9%",
+            "width": "26.8%",
+            "height": "50.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "10": {
+          "type": "WIDGET",
+          "widgetId": "widget_33",
+          "bbox": {
+            "left": "66.0%",
+            "right": "4.2%",
+            "top": "55.7%",
+            "bottom": "2.5%",
+            "width": "29.8%",
+            "height": "41.8%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "3",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    "layout_1": {
+      "type": "FIXED",
+      "content": {},
+      "order": []
+    },
+    "layout_2": {
+      "content": {},
+      "type": "FIXED",
+      "label": "Map FixedLayout"
+    }
+  },
+  "exbVersion": "1.17.0",
+  "mainSizeMode": "LARGE",
+  "theme": "themes/default/",
+  "forBuilderAttributes": {
+    "lockLayout": false
+  },
+  "template": "blankfullscreen",
+  "widgets": {
+    "widget_25": {
+      "uri": "widgets/common/filter/",
+      "version": "1.17.0",
+      "label": "Filtrer",
+      "config": {
+        "logicalOperator": "AND",
+        "filterItems": [
+          {
+            "type": "SINGLE",
+            "name": "Sismiques_3D",
+            "useDataSources": [
+              {
+                "dataSourceId": "dataSource_2-Sismique4_5530",
+                "mainDataSourceId": "dataSource_2-Sismique4_5530",
+                "rootDataSourceId": "dataSource_2",
+                "fields": [
+                  "Qualite_Donnee",
+                  "Annee_Acquisition",
+                  "Type_Leve",
+                  "Format_Stockage"
+                ]
+              }
+            ],
+            "icon": {
+              "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 16 16\"><path fill=\"#000\" fill-rule=\"evenodd\" d=\"M15 1.53V0H1v1.53h.07l5.374 5.288v6.121l2.26 2.224a.5.5 0 0 0 .852-.356V6.825l5.382-5.295zM2 1h12v.049L8.556 6.406l-.001 7.207-1.111-1.093V6.399L2 1.042z\" clip-rule=\"evenodd\"></path></svg>",
+              "properties": {
+                "color": "",
+                "filename": "Filtrer",
+                "originalName": "filter.svg",
+                "inlineSvg": true,
+                "size": 14
+              }
+            },
+            "sqlExprObj": {
+              "logicalOperator": "AND",
+              "parts": [
+                {
+                  "type": "SINGLE",
+                  "jimuFieldName": "Qualite_Donnee",
+                  "operator": "STRING_OPERATOR_IS_ANY_OF",
+                  "valueOptions": {
+                    "isValid": true,
+                    "sourceType": "MULTIPLE",
+                    "inputEditor": "MULTIPLE_SELECT",
+                    "value": [
+                      {
+                        "value": "Bonne",
+                        "label": "Bonne"
+                      }
+                    ]
+                  },
+                  "displayType": "USE_ASK_FOR_VALUE",
+                  "askForValueOptions": {
+                    "label": null,
+                    "display": "BLOCK",
+                    "hint": "",
+                    "cascade": "NONE"
+                  },
+                  "displayLabel": null,
+                  "caseSensitive": false
+                },
+                {
+                  "type": "SINGLE",
+                  "jimuFieldName": "Annee_Acquisition",
+                  "operator": "NUMBER_OPERATOR_IS_ANY_OF",
+                  "valueOptions": {
+                    "isValid": true,
+                    "sourceType": "MULTIPLE",
+                    "inputEditor": "MULTIPLE_SELECT",
+                    "value": null
+                  },
+                  "displayType": "USE_ASK_FOR_VALUE",
+                  "askForValueOptions": {
+                    "label": null,
+                    "display": "BLOCK",
+                    "hint": "",
+                    "cascade": "NONE"
+                  },
+                  "displayLabel": null,
+                  "caseSensitive": false
+                },
+                {
+                  "type": "SINGLE",
+                  "jimuFieldName": "Type_Leve",
+                  "operator": "STRING_OPERATOR_IS_ANY_OF",
+                  "valueOptions": {
+                    "isValid": true,
+                    "sourceType": "MULTIPLE",
+                    "inputEditor": "MULTIPLE_SELECT",
+                    "value": null
+                  },
+                  "displayType": "USE_ASK_FOR_VALUE",
+                  "askForValueOptions": {
+                    "label": null,
+                    "display": "BLOCK",
+                    "hint": "",
+                    "cascade": "NONE"
+                  },
+                  "displayLabel": null,
+                  "caseSensitive": false
+                },
+                {
+                  "type": "SINGLE",
+                  "jimuFieldName": "Format_Stockage",
+                  "operator": "STRING_OPERATOR_IS_ANY_OF",
+                  "valueOptions": {
+                    "isValid": true,
+                    "sourceType": "MULTIPLE",
+                    "inputEditor": "MULTIPLE_SELECT",
+                    "value": null
+                  },
+                  "displayType": "USE_ASK_FOR_VALUE",
+                  "askForValueOptions": {
+                    "label": null,
+                    "display": "BLOCK",
+                    "hint": "",
+                    "cascade": "NONE"
+                  },
+                  "displayLabel": null,
+                  "caseSensitive": false
+                }
+              ],
+              "sql": "Qualite_Donnee IN ('Bonne')",
+              "displaySQL": "(Qualite_Donnee est l’un(e) des ('Bonne')) et (Annee_Acquisition est l’un(e) des (?)) et (Type_Leve est l’un(e) des (?)) et (Format_Stockage est l’un(e) des (?))"
+            },
+            "autoApplyWhenWidgetOpen": true,
+            "collapseFilterExprs": false
+          }
+        ],
+        "arrangeType": "POPPER",
+        "triggerType": "TOGGLE",
+        "omitInternalStyle": false,
+        "resetAll": false,
+        "turnOffAll": false
+      },
+      "id": "widget_25",
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_2-Sismique4_5530",
+          "mainDataSourceId": "dataSource_2-Sismique4_5530",
+          "rootDataSourceId": "dataSource_2",
+          "fields": [
+            "Annee_Acquisition",
+            "Format_Stockage",
+            "Qualite_Donnee",
+            "Type_Leve"
+          ]
+        }
+      ]
+    },
+    "widget_30": {
+      "uri": "widgets/export-pdf-widget/",
+      "version": "1.0.0",
+      "label": "Export PDF Hybride",
+      "config": {
+        "gpServiceUrl": "https://si-mr-recette.amee.ma/server/rest/services/GenererRapportExB/GPServer/G%C3%A9n%C3%A9rer%20Rapport%20ExB%20%20Word",
+        "quality": "standard",
+        "defaultTitle": "Rapport des Indicateurs",
+        "organisme": "AMEE",
+        "includeStats": true,
+        "includeCharts": true,
+        "captureScale": 2,
+        "maxImageWidth": 2400,
+        "captureDelayMs": 500,
+        "pollingIntervalMs": 2000,
+        "jobTimeoutMs": 300000,
+        "selectedWidgets": [
+          {
+            "widgetId": "widget_31",
+            "widgetLabel": "Carte",
+            "widgetType": "map",
+            "enabled": true
+          },
+          {
+            "widgetId": "widget_33",
+            "widgetLabel": "Diagramme 2",
+            "widgetType": "chart",
+            "enabled": true
+          },
+          {
+            "widgetId": "widget_32",
+            "widgetLabel": "Diagramme",
+            "widgetType": "chart",
+            "enabled": true
+          }
+        ],
+        "widgetSelectionMode": "selected"
+      },
+      "id": "widget_30"
+    },
+    "widget_31": {
+      "uri": "widgets/arcgis/arcgis-map/",
+      "version": "1.17.0",
+      "label": "Carte",
+      "config": {
+        "toolConfig": {
+          "canZoom": true,
+          "canHome": true,
+          "canSearch": true,
+          "canNavigation": true
+        },
+        "isUseCustomMapState": false,
+        "initialMapDataSourceID": "dataSource_2",
+        "initialMapState": null,
+        "scaleRange": null
+      },
+      "id": "widget_31",
+      "layouts": {
+        "MapFixedLayout": {
+          "LARGE": "layout_2"
+        }
+      },
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "isOperationalLayer": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      },
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_2",
+          "mainDataSourceId": "dataSource_2"
+        }
+      ]
+    },
+    "widget_32": {
+      "uri": "widgets/common/chart/",
+      "version": "1.17.0",
+      "label": "Diagramme",
+      "config": {
+        "template": "area",
+        "webChart": {
+          "version": "16.1.1",
+          "id": "area",
+          "type": "chart",
+          "dataSource": {
+            "query": {
+              "groupByFieldsForStatistics": [
+                "Permis_Associe"
+              ],
+              "outStatistics": [
+                {
+                  "statisticType": "count",
+                  "onStatisticField": "OBJECTID",
+                  "outStatisticFieldName": "count_of_OBJECTID"
+                }
+              ]
+            }
+          },
+          "rotated": false,
+          "colorMatch": true,
+          "stackedType": "sideBySide",
+          "series": [
+            {
+              "type": "lineSeries",
+              "id": "OBJECTID",
+              "name": "OBJECTID",
+              "x": "Permis_Associe",
+              "y": "count_of_OBJECTID",
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": "#5E8FD0",
+                "width": 2
+              },
+              "dataLabels": {
+                "type": "chartText",
+                "visible": false,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-600)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 10,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "top"
+                }
+              },
+              "binTemporalData": false,
+              "lineSmoothed": false,
+              "showArea": true,
+              "markerVisible": false,
+              "markerSymbol": {
+                "type": "esriSMS",
+                "style": "esriSMSCircle",
+                "color": "#5E8FD0",
+                "size": 6,
+                "outline": {
+                  "type": "esriSLS",
+                  "style": "esriSLSSolid",
+                  "color": "var(--light-900)",
+                  "width": 0
+                }
+              },
+              "dataTooltipVisible": true
+            }
+          ],
+          "axes": [
+            {
+              "type": "chartAxis",
+              "visible": true,
+              "isLogarithmic": false,
+              "title": {
+                "type": "chartText",
+                "visible": false,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-800)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 14,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle"
+                }
+              },
+              "labels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-500)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 12,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle"
+                }
+              },
+              "valueFormat": {
+                "type": "category",
+                "characterLimit": 11
+              },
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": "var(--light-800)",
+                "width": 1
+              },
+              "grid": {
+                "type": "esriSLS",
+                "style": "esriSLSDash",
+                "color": "var(--ref-palette-neutral-400)",
+                "width": 0
+              }
+            },
+            {
+              "type": "chartAxis",
+              "visible": true,
+              "isLogarithmic": false,
+              "title": {
+                "type": "chartText",
+                "visible": false,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-800)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 14,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle"
+                }
+              },
+              "labels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-500)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 12,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle"
+                }
+              },
+              "valueFormat": {
+                "type": "number",
+                "intlOptions": {
+                  "style": "decimal",
+                  "useGrouping": true,
+                  "minimumFractionDigits": 0,
+                  "maximumFractionDigits": 0
+                }
+              },
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": "var(--light-800)",
+                "width": 1
+              },
+              "grid": {
+                "type": "esriSLS",
+                "style": "esriSLSDash",
+                "color": "var(--ref-palette-neutral-400)",
+                "width": 0
+              }
+            }
+          ],
+          "background": "var(--ref-palette-white)",
+          "title": {
+            "type": "chartText",
+            "visible": true,
+            "content": {
+              "type": "esriTS",
+              "color": "var(--ref-palette-black)",
+              "font": {
+                "family": "Avenir Next",
+                "size": 16,
+                "style": "normal",
+                "weight": "normal",
+                "decoration": "none"
+              },
+              "horizontalAlignment": "center",
+              "text": "Total de Permis_Associe"
+            }
+          },
+          "footer": {
+            "type": "chartText",
+            "visible": true,
+            "content": {
+              "type": "esriTS",
+              "color": "var(--ref-palette-neutral-1100)",
+              "font": {
+                "family": "Avenir Next",
+                "size": 12,
+                "style": "normal",
+                "weight": "normal",
+                "decoration": "none"
+              },
+              "horizontalAlignment": "center",
+              "text": ""
+            }
+          },
+          "legend": {
+            "type": "chartLegend",
+            "visible": true,
+            "title": {
+              "type": "chartText",
+              "visible": true,
+              "content": {
+                "type": "esriTS",
+                "color": "var(--ref-palette-neutral-1100)",
+                "font": {
+                  "family": "Avenir Next",
+                  "size": 14,
+                  "style": "normal",
+                  "weight": "normal",
+                  "decoration": "none"
+                },
+                "horizontalAlignment": "center",
+                "text": ""
+              }
+            },
+            "body": {
+              "type": "esriTS",
+              "color": "var(--ref-palette-neutral-1100)",
+              "font": {
+                "family": "Avenir Next",
+                "size": 12,
+                "style": "normal",
+                "weight": "normal",
+                "decoration": "none"
+              },
+              "horizontalAlignment": "center",
+              "text": ""
+            },
+            "position": "bottom"
+          },
+          "orderOptions": {
+            "orderByFields": [
+              "Permis_Associe ASC"
+            ],
+            "data": {
+              "orderType": "arcgis-charts-category",
+              "orderBy": "ASC"
+            }
+          }
+        },
+        "tools": {
+          "cursorEnable": true
+        }
+      },
+      "id": "widget_32",
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_2-Sismique4_9544",
+          "mainDataSourceId": "dataSource_2-Sismique4_9544",
+          "rootDataSourceId": "dataSource_2",
+          "fields": [
+            "Permis_Associe",
+            "OBJECTID"
+          ]
+        }
+      ],
+      "outputDataSources": [
+        "widget_32_output"
+      ]
+    },
+    "widget_33": {
+      "uri": "widgets/common/chart/",
+      "version": "1.17.0",
+      "label": "Diagramme 2",
+      "config": {
+        "template": "column",
+        "webChart": {
+          "version": "16.1.1",
+          "id": "column",
+          "type": "chart",
+          "dataSource": {
+            "query": {
+              "groupByFieldsForStatistics": [
+                "repartition"
+              ],
+              "outStatistics": [
+                {
+                  "statisticType": "count",
+                  "onStatisticField": "objectid",
+                  "outStatisticFieldName": "count_of_objectid"
+                }
+              ]
+            }
+          },
+          "rotated": false,
+          "colorMatch": true,
+          "stackedType": "sideBySide",
+          "series": [
+            {
+              "type": "barSeries",
+              "id": "objectid",
+              "name": "objectid",
+              "x": "repartition",
+              "y": "count_of_objectid",
+              "fillSymbol": {
+                "type": "esriSFS",
+                "style": "esriSFSSolid",
+                "color": "#5E8FD0",
+                "outline": {
+                  "type": "esriSLS",
+                  "style": "esriSLSSolid",
+                  "color": "var(--ref-palette-neutral-700)",
+                  "width": 0
+                }
+              },
+              "dataLabels": {
+                "type": "chartText",
+                "visible": false,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-600)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 10,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "top"
+                }
+              },
+              "binTemporalData": false,
+              "hideOversizedStackedLabels": false,
+              "dataTooltipVisible": true
+            }
+          ],
+          "axes": [
+            {
+              "type": "chartAxis",
+              "visible": true,
+              "isLogarithmic": false,
+              "title": {
+                "type": "chartText",
+                "visible": false,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-800)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 14,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle"
+                }
+              },
+              "labels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-500)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 12,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle"
+                }
+              },
+              "valueFormat": {
+                "type": "category",
+                "characterLimit": 11
+              },
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": "var(--light-800)",
+                "width": 1
+              },
+              "grid": {
+                "type": "esriSLS",
+                "style": "esriSLSDash",
+                "color": "var(--ref-palette-neutral-400)",
+                "width": 0
+              }
+            },
+            {
+              "type": "chartAxis",
+              "visible": true,
+              "isLogarithmic": false,
+              "title": {
+                "type": "chartText",
+                "visible": false,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-800)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 14,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle"
+                }
+              },
+              "labels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "color": "var(--dark-500)",
+                  "font": {
+                    "family": "Avenir Next",
+                    "size": 12,
+                    "style": "normal",
+                    "weight": "normal",
+                    "decoration": "none"
+                  },
+                  "horizontalAlignment": "center",
+                  "verticalAlignment": "middle"
+                }
+              },
+              "valueFormat": {
+                "type": "number",
+                "intlOptions": {
+                  "style": "decimal",
+                  "useGrouping": true,
+                  "minimumFractionDigits": 0,
+                  "maximumFractionDigits": 0
+                }
+              },
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": "var(--light-800)",
+                "width": 1
+              },
+              "grid": {
+                "type": "esriSLS",
+                "style": "esriSLSDash",
+                "color": "var(--ref-palette-neutral-400)",
+                "width": 0
+              }
+            }
+          ],
+          "background": "var(--ref-palette-white)",
+          "title": {
+            "type": "chartText",
+            "visible": true,
+            "content": {
+              "type": "esriTS",
+              "color": "var(--ref-palette-black)",
+              "font": {
+                "family": "Avenir Next",
+                "size": 16,
+                "style": "normal",
+                "weight": "normal",
+                "decoration": "none"
+              },
+              "horizontalAlignment": "center",
+              "text": "Total de repartition"
+            }
+          },
+          "footer": {
+            "type": "chartText",
+            "visible": true,
+            "content": {
+              "type": "esriTS",
+              "color": "var(--ref-palette-neutral-1100)",
+              "font": {
+                "family": "Avenir Next",
+                "size": 12,
+                "style": "normal",
+                "weight": "normal",
+                "decoration": "none"
+              },
+              "horizontalAlignment": "center",
+              "text": ""
+            }
+          },
+          "legend": {
+            "type": "chartLegend",
+            "visible": true,
+            "title": {
+              "type": "chartText",
+              "visible": true,
+              "content": {
+                "type": "esriTS",
+                "color": "var(--ref-palette-neutral-1100)",
+                "font": {
+                  "family": "Avenir Next",
+                  "size": 14,
+                  "style": "normal",
+                  "weight": "normal",
+                  "decoration": "none"
+                },
+                "horizontalAlignment": "center",
+                "text": ""
+              }
+            },
+            "body": {
+              "type": "esriTS",
+              "color": "var(--ref-palette-neutral-1100)",
+              "font": {
+                "family": "Avenir Next",
+                "size": 12,
+                "style": "normal",
+                "weight": "normal",
+                "decoration": "none"
+              },
+              "horizontalAlignment": "center",
+              "text": ""
+            },
+            "position": "bottom"
+          },
+          "orderOptions": {
+            "data": {
+              "orderType": "arcgis-charts-category",
+              "orderBy": "ASC"
+            }
+          }
+        },
+        "tools": {
+          "cursorEnable": true
+        }
+      },
+      "id": "widget_33",
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_3-0",
+          "mainDataSourceId": "dataSource_3-0",
+          "rootDataSourceId": "dataSource_3",
+          "fields": [
+            "repartition",
+            "objectid"
+          ]
+        }
+      ],
+      "outputDataSources": [
+        "widget_33_output"
+      ]
+    }
+  },
+  "widgetsManifest": {},
+  "views": {},
+  "sections": {},
+  "dialogs": {},
+  "messageConfigs": {},
+  "attributes": {
+    "portalUrl": "https://geomatic.maps.arcgis.com"
+  },
+  "sharedThemeVariables": {
+    "header": {},
+    "body": {},
+    "button": {},
+    "logo": {
+      "small": null
+    }
+  },
+  "dataSources": {
+    "dataSource_2": {
+      "id": "dataSource_2",
+      "type": "WEB_MAP",
+      "sourceLabel": "Sismique5",
+      "itemId": "7add95f7a43341eab104d57cf041dbb8",
+      "portalUrl": "https://geomatic.maps.arcgis.com",
+      "childDataSourceJsons": {
+        "Sismique4_5530": {
+          "id": "dataSource_2-Sismique4_5530",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "Sismiques_3D",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "49a3dc36b4bf4093a977aae1b4c41609",
+          "layerId": "2",
+          "url": "https://services3.arcgis.com/hjUMsSJ87zgoicvl/arcgis/rest/services/Sismique4/FeatureServer/2",
+          "query": {
+            "id": "default",
+            "label": "Sismiques_3D"
+          }
+        },
+        "Sismique4_9544": {
+          "id": "dataSource_2-Sismique4_9544",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "Donnees_Non_Sismiques",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "49a3dc36b4bf4093a977aae1b4c41609",
+          "layerId": "0",
+          "url": "https://services3.arcgis.com/hjUMsSJ87zgoicvl/arcgis/rest/services/Sismique4/FeatureServer/0"
+        },
+        "Sismique4_3602": {
+          "id": "dataSource_2-Sismique4_3602",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "Lignes_Sismiques_2D",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "49a3dc36b4bf4093a977aae1b4c41609",
+          "layerId": "1",
+          "url": "https://services3.arcgis.com/hjUMsSJ87zgoicvl/arcgis/rest/services/Sismique4/FeatureServer/1"
+        },
+        "Sismique4_2776": {
+          "id": "dataSource_2-Sismique4_2776",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "Sismique4 - Region",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "49a3dc36b4bf4093a977aae1b4c41609",
+          "layerId": "3",
+          "url": "https://services3.arcgis.com/hjUMsSJ87zgoicvl/arcgis/rest/services/Sismique4/FeatureServer/3"
+        },
+        "Sismique4_3419": {
+          "id": "dataSource_2-Sismique4_3419",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "Province_HCP",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "49a3dc36b4bf4093a977aae1b4c41609",
+          "layerId": "4",
+          "url": "https://services3.arcgis.com/hjUMsSJ87zgoicvl/arcgis/rest/services/Sismique4/FeatureServer/4"
+        },
+        "Sismique4_81": {
+          "id": "dataSource_2-Sismique4_81",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "Permis_Exploration",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "49a3dc36b4bf4093a977aae1b4c41609",
+          "layerId": "5",
+          "url": "https://services3.arcgis.com/hjUMsSJ87zgoicvl/arcgis/rest/services/Sismique4/FeatureServer/5"
+        },
+        "Sismique4_1894": {
+          "id": "dataSource_2-Sismique4_1894",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "Communes_HCP",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "49a3dc36b4bf4093a977aae1b4c41609",
+          "layerId": "6",
+          "url": "https://services3.arcgis.com/hjUMsSJ87zgoicvl/arcgis/rest/services/Sismique4/FeatureServer/6"
+        },
+        "Sismique4_221": {
+          "id": "dataSource_2-Sismique4_221",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "Bassins2",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "49a3dc36b4bf4093a977aae1b4c41609",
+          "layerId": "7",
+          "url": "https://services3.arcgis.com/hjUMsSJ87zgoicvl/arcgis/rest/services/Sismique4/FeatureServer/7"
+        }
+      },
+      "isHidden": false
+    },
+    "dataSource_3": {
+      "id": "dataSource_3",
+      "type": "FEATURE_SERVICE",
+      "sourceLabel": "sde_sde_vw_valeurdonnee_complet",
+      "itemId": "c9b2f7b5567e4c829fad6bb519729804",
+      "portalUrl": "https://geomatic.maps.arcgis.com",
+      "url": "https://services3.arcgis.com/hjUMsSJ87zgoicvl/arcgis/rest/services/sde_sde_vw_valeurdonnee_complet/FeatureServer"
+    },
+    "widget_32_output": {
+      "id": "widget_32_output",
+      "type": "FEATURE_LAYER",
+      "label": "Statistiques Diagramme",
+      "originDataSources": [
+        {
+          "dataSourceId": "dataSource_2-Sismique4_9544",
+          "mainDataSourceId": "dataSource_2-Sismique4_9544",
+          "rootDataSourceId": "dataSource_2"
+        }
+      ],
+      "isOutputFromWidget": true,
+      "isDataInDataSourceInstance": true,
+      "schema": {
+        "idField": "__outputid__",
+        "label": "Statistiques Diagramme",
+        "fields": {
+          "__outputid__": {
+            "jimuName": "__outputid__",
+            "alias": "OBJECTID",
+            "type": "NUMBER",
+            "esriType": "esriFieldTypeOID",
+            "name": "__outputid__"
+          },
+          "Permis_Associe": {
+            "jimuName": "Permis_Associe",
+            "name": "Permis_Associe",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "Permis_Associe",
+            "format": null,
+            "originFields": [
+              "Permis_Associe"
+            ]
+          },
+          "count_of_OBJECTID": {
+            "jimuName": "count_of_OBJECTID",
+            "name": "count_of_OBJECTID",
+            "type": "NUMBER",
+            "esriType": "esriFieldTypeInteger",
+            "alias": "Count of OBJECTID",
+            "format": {
+              "digitSeparator": false,
+              "places": 0
+            },
+            "originFields": [
+              "OBJECTID"
+            ]
+          }
+        }
+      }
+    },
+    "widget_33_output": {
+      "id": "widget_33_output",
+      "type": "FEATURE_LAYER",
+      "label": "Statistiques Diagramme 2",
+      "originDataSources": [
+        {
+          "dataSourceId": "dataSource_3-0",
+          "mainDataSourceId": "dataSource_3-0",
+          "rootDataSourceId": "dataSource_3"
+        }
+      ],
+      "isOutputFromWidget": true,
+      "isDataInDataSourceInstance": true,
+      "schema": {
+        "idField": "__outputid__",
+        "label": "Statistiques Diagramme 2",
+        "fields": {
+          "__outputid__": {
+            "jimuName": "__outputid__",
+            "alias": "OBJECTID",
+            "type": "NUMBER",
+            "esriType": "esriFieldTypeOID",
+            "name": "__outputid__"
+          },
+          "repartition": {
+            "jimuName": "repartition",
+            "name": "repartition",
+            "type": "STRING",
+            "esriType": "esriFieldTypeString",
+            "alias": "repartition",
+            "format": null,
+            "originFields": [
+              "repartition"
+            ]
+          },
+          "count_of_objectid": {
+            "jimuName": "count_of_objectid",
+            "name": "count_of_objectid",
+            "type": "NUMBER",
+            "esriType": "esriFieldTypeInteger",
+            "alias": "Count of objectid",
+            "format": {
+              "digitSeparator": false,
+              "places": 0
+            },
+            "originFields": [
+              "objectid"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "originExbVersion": "1.17.0",
+  "pageStructure": [
+    {
+      "page_0": []
+    }
+  ],
+  "timestamp": 1779286249962,
+  "utilities": {
+    "utility_1": {
+      "id": "utility_1",
+      "type": "PRINTING",
+      "name": "printTask",
+      "label": "Impression",
+      "url": "https://utility.arcgisonline.com/arcgis/rest/services/Utilities/PrintingTools/GPServer/Export%20Web%20Map%20Task",
+      "source": "org",
+      "orgSetting": {}
+    }
+  }
+}

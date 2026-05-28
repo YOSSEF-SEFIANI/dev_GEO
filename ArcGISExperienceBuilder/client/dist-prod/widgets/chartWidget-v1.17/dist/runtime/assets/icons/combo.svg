@@ -1,0 +1,31 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Y-axis ticks -->
+<rect x="24" y="83" width="8" height="16" transform="rotate(-90 24 83)" fill="black"/>
+<rect x="24" y="144" width="8" height="16" transform="rotate(-90 24 144)" fill="black"/>
+<rect x="24" y="204" width="8" height="16" transform="rotate(-90 24 204)" fill="black"/>
+<rect x="24" y="266" width="8" height="16" transform="rotate(-90 24 266)" fill="black"/>
+<rect x="24" y="327" width="8" height="16" transform="rotate(-90 24 327)" fill="black"/>
+<!-- X-axis ticks -->
+<rect x="85" y="376" width="8" height="24" transform="rotate(-90 85 376)" fill="black"/>
+<rect x="155" y="376" width="8" height="24" transform="rotate(-90 155 376)" fill="black"/>
+<rect x="225" y="376" width="8" height="24" transform="rotate(-90 225 376)" fill="black"/>
+<rect x="295" y="376" width="8" height="24" transform="rotate(-90 295 376)" fill="black"/>
+<!-- Axes -->
+<path fill-rule="evenodd" clip-rule="evenodd" d="M376 354.501L376 355.5L45.4984 355.5L45.4984 359.5L44.4984 359.5L44.4984 355.5L40.5 355.5L40.5 354.5L44.5 354.5L44.5 27.5L45.4984 27.5L45.4984 354.501L376 354.501Z" fill="black"/>
+<!-- Column bars (4 groups, 2 bars each) -->
+<rect x="60" y="200" width="28" height="155" fill="black"/>
+<rect x="92" y="240" width="28" height="115" fill="black"/>
+<rect x="130" y="160" width="28" height="195" fill="black"/>
+<rect x="162" y="190" width="28" height="165" fill="black"/>
+<rect x="200" y="120" width="28" height="235" fill="black"/>
+<rect x="232" y="150" width="28" height="205" fill="black"/>
+<rect x="270" y="170" width="28" height="185" fill="black"/>
+<rect x="302" y="210" width="28" height="145" fill="black"/>
+<!-- Line overlay connecting bar tops -->
+<path fill-rule="evenodd" clip-rule="evenodd" d="M74 199L145 159L216 119L287 169L358 129L358 121L287 161L216 111L145 151L74 191L74 199Z" fill="black"/>
+<circle cx="74" cy="195" r="7" fill="black"/>
+<circle cx="145" cy="155" r="7" fill="black"/>
+<circle cx="216" cy="115" r="7" fill="black"/>
+<circle cx="287" cy="165" r="7" fill="black"/>
+<circle cx="358" cy="125" r="7" fill="black"/>
+</svg>

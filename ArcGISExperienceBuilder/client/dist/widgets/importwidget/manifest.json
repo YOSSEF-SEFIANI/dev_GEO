@@ -1,0 +1,26 @@
+{
+  "name": "importwidget",
+  "label": "importwidget",
+  "type": "widget",
+  "version": "2.0.0",
+  "exbVersion": "1.17.0",
+  "author": "AMEE - Salma",
+  "description": "Widget d'importation de valeurs d'indicateurs depuis Excel format Canva Jamal avec résolution automatique des noms vers les IDs",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {
+    "hasConfig": true,
+    "supportInlineEditing": true,
+    "canUseTooltip": true
+  },
+  "translatedLocales": [
+    "en",
+    "fr"
+  ],
+  "defaultSize": {
+    "width": 950,
+    "height": 800
+  },
+  "publishMessages": [],
+  "messageActions": []
+}

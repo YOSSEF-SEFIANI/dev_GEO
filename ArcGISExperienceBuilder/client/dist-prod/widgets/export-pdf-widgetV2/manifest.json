@@ -1,0 +1,24 @@
+{
+  "name": "export-pdf-widgetV2",
+  "label": "Export PDF Hybride",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.17.*",
+  "author": "YOSSEF-SEFIANI",
+  "description": "Widget de génération de rapports PDF hybrides. Capture les widgets ExB visibles (carte, graphiques, tableaux, indicateurs) et les envoie au GP Service pour assembler un PDF HD professionnel.",
+  "copyright": "",
+  "license": "Interne",
+  "properties": {
+    "canCreateMapView": false,
+    "hasVersionManager": false
+  },
+  "translatedLocales": [
+    "fr",
+    "en"
+  ],
+  "defaultLocale": "fr",
+  "jipiVersion": "latest",
+  "dependency": [
+    "jimu-arcgis"
+  ]
+}

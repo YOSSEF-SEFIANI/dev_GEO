@@ -1,0 +1,15 @@
+{
+  "gpServiceUrl": "https://si-mr-recette.amee.ma/server/rest/services/GenerateHybridReport/GPServer/Generer%20Rapport%20PDF%20Hybride",
+  "quality": "standard",
+  "defaultTitle": "Rapport des Indicateurs",
+  "organisme": "AMEE",
+  "includeStats": true,
+  "includeCharts": true,
+  "captureScale": 2,
+  "maxImageWidth": 2400,
+  "captureDelayMs": 500,
+  "pollingIntervalMs": 2000,
+  "jobTimeoutMs": 300000,
+  "selectedWidgets": [],
+  "widgetSelectionMode": "all"
+}

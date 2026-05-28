@@ -1,0 +1,19 @@
+{
+  "logicalOperator": "AND",
+  "filterItems": [],
+  "arrangeType": "BLOCK",
+  "triggerType": "TOGGLE",
+  "omitInternalStyle": false,
+  "resetAll": false,
+  "turnOffAll": false,
+  "advancedFeaturesEnabled": false,
+  "debugMode": false,
+  "performanceOptions": {
+    "enableCache": true,
+    "cacheTTL": 300000,
+    "enableParallelExecution": true,
+    "maxConcurrentQueries": 5,
+    "timeout": 30000,
+    "enableOptimization": true
+  }
+}

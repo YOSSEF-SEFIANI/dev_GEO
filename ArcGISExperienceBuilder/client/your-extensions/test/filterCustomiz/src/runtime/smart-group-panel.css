@@ -1,0 +1,453 @@
+/**
+ * Styles pour SmartGroupPanel - Style SQL Generator (Noir)
+ */
+
+.smart-group-panel {
+  font-family: "Avenir Next", "Segoe UI", Roboto, sans-serif;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+.smart-group-panel h3 {
+  font-size: 14px;
+  font-weight: 400;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.smart-group-panel h4 {
+  font-size: 13px;
+  font-weight: 400;
+  color: #fff;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+}
+
+/* DataSource Info Card - Style vert */
+.datasource-info-card {
+  background: linear-gradient(135deg, #80cbc4 0%, #4db6ac 100%);
+  border-radius: 4px;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+}
+
+.datasource-info-card .ds-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #004d40;
+  margin-bottom: 2px;
+}
+
+.datasource-info-card .ds-value {
+  font-size: 13px;
+  color: #1a1a1a;
+}
+
+/* Section Suggestions Auto-détectées */
+.suggestions-section {
+  margin-bottom: 24px;
+}
+
+.suggestions-section h4 {
+  font-size: 14px;
+  color: #ffffff;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #333;
+}
+
+.suggestions-count {
+  font-size: 12px;
+  color: #888;
+  font-weight: 400;
+  margin-left: 6px;
+}
+
+/* Suggestions auto-détectées - Cards blanches */
+.smart-group-suggestion {
+  background-color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  color: #333;
+  position: relative;
+  transition: box-shadow 0.2s ease;
+}
+
+.smart-group-suggestion:hover {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.smart-group-suggestion.applied {
+  border-left: 4px solid #00bcd4 !important;
+}
+
+/* Field mapping row */
+.suggestion-fields {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.suggestion-field {
+  font-size: 13px;
+  color: #333;
+  font-weight: 500;
+}
+
+.suggestion-arrow {
+  color: #999;
+  font-size: 12px;
+}
+
+.suggestion-target {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Metrics row */
+.suggestion-metrics {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: #666;
+}
+
+.suggestion-metrics span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Bouton Appliquer */
+.suggestion-apply-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #00bcd4;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 12px;
+  color: #000;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.suggestion-apply-btn:hover {
+  background-color: #00acc1;
+}
+
+/* Mappings actifs */
+.smart-group-mapping {
+  background-color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  color: #333;
+  transition: box-shadow 0.2s ease;
+}
+
+.smart-group-mapping:hover {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.smart-group-mapping.manual {
+  border-left: 4px solid #ffc107 !important;
+}
+
+.smart-group-mapping.auto {
+  border-left: 4px solid #00bcd4 !important;
+}
+
+/* Badges de compatibilité - Style SQL Generator */
+.compatibility-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.compatibility-badge.exact {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.compatibility-badge.high {
+  background-color: #e0f7fa;
+  color: #00838f;
+}
+
+.compatibility-badge.medium {
+  background-color: #fff8e1;
+  color: #f57f17;
+}
+
+.compatibility-badge.low {
+  background-color: #fff3e0;
+  color: #e65100;
+}
+
+.compatibility-badge.incompatible {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+/* Progress bar pour similarité */
+.similarity-bar {
+  height: 3px;
+  background-color: #e0e0e0;
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.similarity-bar-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.similarity-bar-fill.high {
+  background-color: #00bcd4;
+}
+
+.similarity-bar-fill.medium {
+  background-color: #ffc107;
+}
+
+.similarity-bar-fill.low {
+  background-color: #f44336;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.smart-group-panel > div {
+  animation: fadeIn 0.2s ease;
+}
+
+/* Scrollbar - Style SQL Generator */
+.smart-group-panel ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.smart-group-panel ::-webkit-scrollbar-track {
+  background: #2a2a2a;
+}
+
+.smart-group-panel ::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 4px;
+}
+
+.smart-group-panel ::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}
+
+/* Carousel dots */
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.carousel-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #555;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.carousel-dot.active {
+  background-color: #00bcd4;
+}
+
+/* Section Ajouter Mapping Manuel - Style SQL Generator Noir */
+.manual-mapping-section {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+}
+
+.manual-mapping-section h4 {
+  font-size: 14px;
+  color: #ffffff;
+  margin-bottom: 14px;
+}
+
+.manual-mapping-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Select - Style SQL Generator (fond noir) */
+.manual-mapping-select,
+.smart-group-select {
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 0;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #fff;
+  width: 100%;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23888' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+}
+
+.manual-mapping-select:focus,
+.smart-group-select:focus {
+  outline: none;
+  border-color: #00bcd4;
+}
+
+.manual-mapping-select:hover,
+.smart-group-select:hover {
+  border-color: #555;
+}
+
+/* Boutons - Style SQL Generator */
+.manual-mapping-btn {
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 0;
+  padding: 10px 20px;
+  font-size: 13px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.manual-mapping-btn:hover {
+  background-color: #333;
+  border-color: #555;
+}
+
+.manual-mapping-btn.primary {
+  background-color: #00bcd4;
+  border-color: #00bcd4;
+  color: #000;
+}
+
+.manual-mapping-btn.primary:hover {
+  background-color: #00acc1;
+}
+
+.manual-mapping-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Mappings Actifs section */
+.active-mappings-section {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+}
+
+.active-mappings-section h4 {
+  font-size: 14px;
+  color: #ffffff;
+  margin-bottom: 14px;
+}
+
+/* Labels de section */
+.section-label {
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Row avec label */
+.form-row {
+  margin-bottom: 14px;
+}
+
+.form-row label {
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* DataSource list items - Style SQL Generator */
+.datasource-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  background-color: #252525;
+  margin-bottom: 8px;
+  border-left: 3px solid transparent;
+}
+
+.datasource-list-item .ds-name {
+  font-size: 13px;
+  color: #fff;
+}
+
+.datasource-list-item .ds-status {
+  font-size: 12px;
+  color: #888;
+}
+
+.datasource-list-item.selected {
+  border-left-color: #00bcd4;
+  background-color: #1f2d2d;
+}
+
+/* Checkbox et Radio - Style SQL Generator */
+.smart-group-checkbox,
+.smart-group-radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #fff;
+  cursor: pointer;
+  padding: 8px 0;
+}
+
+.smart-group-checkbox input,
+.smart-group-radio input {
+  accent-color: #00bcd4;
+  width: 16px;
+  height: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .smart-group-panel {
+    padding: 12px;
+  }
+
+  .smart-group-panel h3 {
+    font-size: 1.1rem;
+  }
+
+  .smart-group-panel h4 {
+    font-size: 0.95rem;
+  }
+}

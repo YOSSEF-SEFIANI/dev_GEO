@@ -1,0 +1,390 @@
+{
+  "nodes": [
+    {
+      "name": "widgets/chartWidget-v1.17/dist/runtime/widget",
+      "size": 261443
+    },
+    {
+      "name": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "size": 599513
+    },
+    {
+      "name": "widgets/filterCustomiz/dist/runtime/widget",
+      "size": 72598
+    },
+    {
+      "name": "widgets/filterCustomiz/dist/tools/app-config-operations",
+      "size": 3266
+    },
+    {
+      "name": "widgets/filterCustomiz/dist/setting/setting",
+      "size": 99383
+    },
+    {
+      "name": "widgets/simple/dist/runtime/widget",
+      "size": 1465
+    },
+    {
+      "name": "widgets/printCustomized/dist/runtime/widget",
+      "size": 1453524
+    },
+    {
+      "name": "widgets/printCustomized/dist/tools/app-config-operations",
+      "size": 4432
+    },
+    {
+      "name": "widgets/printCustomized/dist/setting/setting",
+      "size": 505108
+    },
+    {
+      "name": "widgets/export-pdf-widget/dist/runtime/widget",
+      "size": 174174
+    },
+    {
+      "name": "widgets/export-pdf-widget/dist/setting/setting",
+      "size": 53363
+    },
+    {
+      "name": "widgets/export-pdf-widget-v1/dist/runtime/widget",
+      "size": 266498
+    },
+    {
+      "name": "widgets/export-pdf-widget-v1/dist/setting/setting",
+      "size": 52751
+    },
+    {
+      "name": "widgets/export-pdf-widgetV2/dist/runtime/widget",
+      "size": 267143
+    },
+    {
+      "name": "widgets/export-pdf-widgetV2/dist/setting/setting",
+      "size": 48183
+    },
+    {
+      "name": "widgets/chartWidget-v1.17/dist/message-actions/filter-data-records",
+      "size": 6664
+    },
+    {
+      "name": "widgets/chartWidget-v1.17/dist/message-actions/filter-data-records-setting",
+      "size": 6399
+    },
+    {
+      "name": "widgets/importwidget/dist/runtime/widget",
+      "size": 994364
+    },
+    {
+      "name": "widgets/importwidget/dist/setting/setting",
+      "size": 4591
+    }
+  ],
+  "links": [
+    {
+      "source": "widgets/chartWidget-v1.17/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/runtime/widget",
+      "target": "jimu-theme/index"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/runtime/widget",
+      "target": "jimu-ui/advanced/chart"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/runtime/widget",
+      "target": "jimu-ui/basic/color-picker"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "target": "jimu-for-builder/index"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "target": "jimu-layouts/layout-runtime"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "target": "jimu-theme/index"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "target": "jimu-ui/advanced/chart"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "target": "jimu-ui/advanced/rich-text-editor"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "target": "jimu-ui/advanced/style-setting-components"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/setting/setting",
+      "target": "jimu-ui/basic/color-picker"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/runtime/widget",
+      "target": "jimu-ui/basic/sql-expression-runtime"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/tools/app-config-operations",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/setting/setting",
+      "target": "jimu-for-builder/index"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/setting/setting",
+      "target": "jimu-layouts/layout-runtime"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/setting/setting",
+      "target": "jimu-ui/advanced/resource-selector"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/setting/setting",
+      "target": "jimu-ui/advanced/sql-expression-builder"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/setting/setting",
+      "target": "jimu-ui/basic/list-tree"
+    },
+    {
+      "source": "widgets/filterCustomiz/dist/setting/setting",
+      "target": "jimu-ui/basic/sql-expression-runtime"
+    },
+    {
+      "source": "widgets/simple/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/printCustomized/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/printCustomized/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/printCustomized/dist/runtime/widget",
+      "target": "jimu-theme/index"
+    },
+    {
+      "source": "widgets/printCustomized/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/printCustomized/dist/tools/app-config-operations",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-for-builder/index"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-for-builder/service"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-theme/index"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-ui/advanced/style-setting-components"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-ui/advanced/utility-selector"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-ui/basic/color-picker"
+    },
+    {
+      "source": "widgets/printCustomized/dist/setting/setting",
+      "target": "jimu-ui/basic/list-tree"
+    },
+    {
+      "source": "widgets/export-pdf-widget/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/export-pdf-widget/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/export-pdf-widget/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/export-pdf-widget/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/export-pdf-widget/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/export-pdf-widget/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/export-pdf-widget-v1/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/export-pdf-widget-v1/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/export-pdf-widget-v1/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/export-pdf-widget-v1/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/export-pdf-widget-v1/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/export-pdf-widget-v1/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/export-pdf-widgetV2/dist/runtime/widget",
+      "target": "jimu-arcgis/index"
+    },
+    {
+      "source": "widgets/export-pdf-widgetV2/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/export-pdf-widgetV2/dist/runtime/widget",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/export-pdf-widgetV2/dist/setting/setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/export-pdf-widgetV2/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/export-pdf-widgetV2/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/message-actions/filter-data-records",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/message-actions/filter-data-records-setting",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/message-actions/filter-data-records-setting",
+      "target": "jimu-ui/advanced/data-source-selector"
+    },
+    {
+      "source": "widgets/chartWidget-v1.17/dist/message-actions/filter-data-records-setting",
+      "target": "jimu-ui/advanced/setting-components"
+    },
+    {
+      "source": "widgets/importwidget/dist/runtime/widget",
+      "target": "esri/Graphic"
+    },
+    {
+      "source": "widgets/importwidget/dist/runtime/widget",
+      "target": "esri/layers/FeatureLayer"
+    },
+    {
+      "source": "widgets/importwidget/dist/runtime/widget",
+      "target": "jimu-core/index"
+    },
+    {
+      "source": "widgets/importwidget/dist/runtime/widget",
+      "target": "jimu-core/react"
+    },
+    {
+      "source": "widgets/importwidget/dist/setting/setting",
+      "target": "jimu-core/react"
+    },
+    {
+      "source": "widgets/importwidget/dist/setting/setting",
+      "target": "jimu-ui/index"
+    },
+    {
+      "source": "widgets/importwidget/dist/setting/setting",
+      "target": "jimu-ui/advanced/setting-components"
+    }
+  ]
+}

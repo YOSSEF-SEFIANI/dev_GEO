@@ -1,0 +1,25 @@
+{
+  "created": 1769673769919,
+  "description": "",
+  "id": "0",
+  "modified": 1779286250703,
+  "owner": "formation6_geomatic",
+  "tags": [],
+  "thumbnail": null,
+  "title": "Expérience sans titre 1",
+  "type": "Web Experience",
+  "snippet": "",
+  "typeKeywords": [
+    "EXB Experience",
+    "Ready To Use",
+    "JavaScript",
+    "status: Published",
+    "version:1.17.0",
+    "publishVersion:1.17.0"
+  ],
+  "portalUrl": "https://geomatic.maps.arcgis.com",
+  "username": "formation6_geomatic",
+  "name": "Expérience sans titre 1",
+  "isLocalApp": true,
+  "url": null
+}
